@@ -22,3 +22,5 @@
 git clone https://github.com/skrizzz-dev/GUI-Calculator.git
 cd GUI-Calculator
 python calculator.py
+
+<img width="238" height="391" alt="Calculator_screenshot" src="https://github.com/user-attachments/assets/5ec25a50-897c-4e53-abde-4eabaef4b7c4" />
